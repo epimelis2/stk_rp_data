@@ -1,0 +1,51 @@
+--------------------------------------------------
+--Notes on BOTS
+--------------------------------------------------
+
+Rangebot V1 - original rangebot which goes long on bearish xover
+Rangebot V1A - "Cleaned" up version of RANGEBOT_V1 without default trend and the inability to easily to go long or short during intraday trading.
+
+Rangebot V4 - V1 with ATR stop to restrict/control entries - improved results with lower # of trades and higher profits - original from AJ
+Rangebot V4A - "Cleaned" up version of RANGEBOT_V4 without default trend and the inability to easily to go long or short during intraday trading.
+
+
+--------------------------------------------------
+--Rangebot - UVXY
+--------------------------------------------------
+
+RANGEBOT_V1_AMEX_UVXY_1.20181001_20190731 - baseline for rangebot on UVXY 1min data
+RANGEBOT_V4_AMEX_UVXY_1.20181001_20190731 - improved results using ATR stop indicator - built by Ahmad
+
+todo : run rangebot V1A
+todo : COMPARE - rangebot V1 with V1A
+
+todo : run rangebot V4A
+todo : COMPARE - rangebot V4 with V4A - must have no discrepancies
+
+
+--------------------------------------------------
+--Rangebot - TQQQ
+--------------------------------------------------
+
+RANGEBOT_V1A_NASDAQ_TQQQ_1.20180101_20190731 - baseline for rangebot on TQQQ 1 min data
+
+todo : run rangebot V1 on TQQQ 
+todo : COMPARE - rangebot V1 with V1A - must have no discrepancies
+
+todo : run rangebot V4 on TQQQ
+todo : run rangebot V4A on TQQQ
+todo : COMPARE - rangebot V4 with V4A - must have no discrepancies
+
+--------------------------------------------------
+--Rangebot - SVXY
+--------------------------------------------------
+
+RANGEBOT_V1_AMEX_SVXY_1.20181001_20190731 - baseline for rangebot on SVXY 1min data
+
+todo : run rangebot V1 on SVXY
+todo : COMPARE - rangebot V1 with V1A - must have no discrepancies
+
+todo : run rangebot V4 on SVXY
+todo : run rangebot V4A on SVXY
+todo : COMPARE - rangebot V4 with V4A - must have no discrepancies
+

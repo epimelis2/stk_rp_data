@@ -1,0 +1,8 @@
+Bad pricing data
+-----------------------------
+
+UVXY/TQQQ 1 min and 5 mins
+- 20181205 - returns 20181204 prices!! resulting in uq constraint violation - prices not loaded for this day
+
+ib_cal - cal_date of 20181205 update to a non trading day so that replays will not run for this trade date.
+
